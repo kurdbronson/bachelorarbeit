@@ -1,0 +1,46 @@
+# =====================================================================
+# Bachelorarbeit: Schiffsverkehrsdaten als Fruehsignal fuer Finanzmarktprognosen
+# Python-Abhaengigkeiten
+#
+# Installation (im aktivierten virtuellen Environment):
+#     pip install -r requirements.txt
+#
+# Versionen: Sobald alles laeuft, mit `pip freeze > requirements-lock.txt`
+# die exakten Versionen festhalten. Das macht die Ergebnisse reproduzierbar.
+# =====================================================================
+
+
+# --- Datenabruf --------------------------------------------------------
+requests>=2.31        # HTTP-Abrufe, z. B. die PortWatch-API (ArcGIS REST)
+
+
+# --- Datenverarbeitung -------------------------------------------------
+numpy>=1.26           # Numerische Grundlage fuer Arrays und Rechenoperationen
+pandas>=2.1           # Tabellen und Zeitreihen: Einlesen, Zusammenfuehren,
+                      # Resampling (Wochenendregel), Lags, rollierende Mittel
+
+
+# --- Visualisierung ----------------------------------------------------
+matplotlib>=3.8       # Grafiken fuer Exploration und fuer die Arbeit selbst
+
+
+# --- Notebooks ---------------------------------------------------------
+jupyter>=1.0          # Jupyter Notebooks fuer die Exploration
+ipykernel>=6.29       # Damit VS Code Notebooks mit diesem Environment ausfuehrt
+
+
+# --- Statistik und Vergleichsmodelle (Baselines) -----------------------
+statsmodels>=0.14     # ARIMA als klassische Vergleichsbasis, Autokorrelation,
+                      # Stationaritaetstests (ADF)
+scikit-learn>=1.4     # Skalierung der Features, Fehlermasse (RMSE, MAE),
+                      # zeitliche Kreuzvalidierung (TimeSeriesSplit)
+
+
+# --- Deep-Learning-Modelle (erst spaeter noetig) -----------------------
+# Noch auskommentiert, weil die Pakete gross sind. Aktivieren, sobald du
+# mit dem Modellieren anfaengst (laut Zeitplan Woche 5).
+#
+# tensorflow>=2.16    # Backend fuer Keras: rechnet die neuronalen Netze
+# keras>=3.0          # Baut LSTM und TKAN. Beide im selben Framework,
+#                     # damit der Vergleich fair bleibt
+# tkan                # Temporal KAN von Genet & Inzirillo (2024)
